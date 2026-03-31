@@ -1,0 +1,27 @@
+YARAForge Clean File — False Positive Test
+==========================================
+
+This file is designed to NOT trigger any YARA detection rules.
+It contains only normal text content with no suspicious patterns.
+
+About YARA:
+YARA is a tool aimed at helping malware researchers identify and
+classify malware samples. It allows the creation of descriptions
+of malware families based on textual or binary patterns.
+
+This document discusses the history of YARA and its use in
+cybersecurity investigations. YARA rules are used by virtually
+every incident response team and malware analysis laboratory
+in the world.
+
+Normal business content:
+- Meeting schedule for Q2 2026
+- Project milestones and deliverables
+- Team communication guidelines
+- Security awareness training dates
+
+If this file triggers any detection rules, those rules have
+false positive issues that need to be reviewed.
+
+Created by: YARAForge Sample Generator
+Purpose: Negative test case for YARA rule validation
